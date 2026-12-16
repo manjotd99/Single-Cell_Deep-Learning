@@ -1,0 +1,8 @@
+scanpy
+scvi-tools
+torch
+scikit-learn
+matplotlib
+pandas
+numpy
+harmonypy
